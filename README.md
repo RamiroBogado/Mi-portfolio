@@ -4,7 +4,7 @@
     <h1 align="center"><b>RB.</b></h1>
   </a>
   <p align="center">
-    Portfolio personal de <strong>Ramiro Enzo Bogado León</strong> &mdash; Backend Developer | Java · Spring Boot | AI Agents · MCP · RAG
+    Portfolio personal de <strong>Ramiro Enzo Bogado León</strong> &mdash; AI Engineer | MCP · RAG · SDD | Building APIs, AI Agents &amp; Intelligent Systems
   </p>
   <br />
 </div>

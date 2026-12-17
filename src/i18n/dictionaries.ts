@@ -81,9 +81,9 @@ const en: Dictionary = {
     action: "Switch language to Spanish",
   },
   hero: {
-    eyebrow: "Backend Developer Junior | Java · Spring Boot · React | AI Agents · MCP · RAG · SDD",
+    eyebrow: "AI Engineer | MCP · RAG · SDD | Building APIs, AI Agents & Intelligent Systems",
     description:
-      "Junior Backend Developer (Java/Spring Boot) building REST APIs and AI-powered apps — including FinanzasAppSDD, a multi-user finance manager with an intelligent assistant.",
+      "AI Engineer building LLM applications end to end: hybrid-search RAG, function calling and human-in-the-loop actions, served with FastAPI and backed by REST APIs.",
     viewProjects: "View Projects",
     downloadCv: "Download CV",
     scroll: "Scroll",
@@ -92,9 +92,9 @@ const en: Dictionary = {
     title: "About Me",
     subtitle: "Background",
     paragraph1:
-      "Backend Developer specialized in Java and Spring Boot, with hands-on experience building REST APIs, designing database schemas, and implementing client-server architectures. Currently pursuing a Bachelor's in Information Systems (UNLA, 4th year) and a postgraduate diploma in AI Agent Architecture covering MCP, LangGraph, and RAG.",
+      "AI Engineer building LLM applications end to end: hybrid-search RAG, function calling and human-in-the-loop actions, served with FastAPI and backed by REST APIs.",
     paragraph2:
-      "I complement my software development skills with over 10 years of technical expertise from electronics repair, computer maintenance, and high-pressure operational roles in emergency response coordination — experience that sharpened my diagnostic thinking, quality standards, and ability to perform under pressure.",
+      "Backend experience in Java/Spring Boot and Node.js/Express. Systems student at UNLa (GPA 8.20/10) with a Programmer Analyst degree and 6 years in emergency operations.",
   },
   techStack: {
     title: "Tech Stack",
@@ -135,7 +135,7 @@ const en: Dictionary = {
       "I am always open to new opportunities, collaborations, and interesting projects. Whether you have a question or just want to say hello, feel free to reach out.",
   },
   footer: {
-    tagline: "Backend Developer. Java & Spring Boot. AI Agents.",
+    tagline: "AI Engineer. MCP, RAG & SDD.",
     rights: "All rights reserved.",
     emailLabel: "Email",
     backToTopLabel: "Back to top",
@@ -160,10 +160,9 @@ const es: Dictionary = {
     action: "Cambiar el idioma a inglés",
   },
   hero: {
-    eyebrow:
-      "Desarrollador Backend Junior | Java · Spring Boot · React | Agentes de IA · MCP · RAG · SDD",
+    eyebrow: "Ingeniero de IA | MCP · RAG · SDD | APIs, Agentes de IA y Sistemas Inteligentes",
     description:
-      "Desarrollador Backend Junior (Java/Spring Boot) que crea APIs REST y aplicaciones con IA — incluyendo FinanzasAppSDD, un gestor de finanzas multiusuario con asistente inteligente.",
+      "Ingeniero de IA que construye aplicaciones LLM de punta a punta: RAG con búsqueda híbrida, function calling y acciones human-in-the-loop, servidas con FastAPI y respaldadas por APIs REST.",
     viewProjects: "Ver proyectos",
     downloadCv: "Descargar CV",
     scroll: "Desplázate",
@@ -172,9 +171,9 @@ const es: Dictionary = {
     title: "Sobre mí",
     subtitle: "Trayectoria",
     paragraph1:
-      "Desarrollador Backend especializado en Java y Spring Boot, con experiencia práctica en la creación de APIs REST, el diseño de esquemas de bases de datos y la implementación de arquitecturas cliente-servidor. Actualmente cursa la Licenciatura en Sistemas de Información (UNLa, 4.º año) y un diplomado de posgrado en Arquitectura de Agentes de IA que abarca MCP, LangGraph y RAG.",
+      "Ingeniero de IA que construye aplicaciones LLM de punta a punta: RAG con búsqueda híbrida, function calling y acciones human-in-the-loop, servidas con FastAPI y respaldadas por APIs REST.",
     paragraph2:
-      "Complemento mis habilidades de desarrollo de software con más de 10 años de experiencia técnica en reparación de electrónica, mantenimiento de computadoras y funciones operativas de alta exigencia en coordinación de emergencias, experiencia que fortaleció mi capacidad de diagnóstico, mis estándares de calidad y mi desempeño bajo presión.",
+      "Experiencia backend en Java/Spring Boot y Node.js/Express. Estudiante de Sistemas en UNLa (promedio 8.20/10), con título de Analista Programador y 6 años en operaciones de emergencia.",
   },
   techStack: {
     title: "Stack Tecnológico",
@@ -215,7 +214,7 @@ const es: Dictionary = {
       "Siempre estoy abierto a nuevas oportunidades, colaboraciones y proyectos interesantes. Si tienes alguna pregunta o simplemente quieres saludar, no dudes en escribirme.",
   },
   footer: {
-    tagline: "Desarrollador Backend. Java y Spring Boot. Agentes de IA.",
+    tagline: "Ingeniero de IA. MCP, RAG y SDD.",
     rights: "Todos los derechos reservados.",
     emailLabel: "Correo electrónico",
     backToTopLabel: "Volver arriba",
